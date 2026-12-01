@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#3b0714">
+  <meta name="description" content="एक शाही निमंत्रण — शुभ विवाह, 09 दिसम्बर 2026">
+  <title>शाही निमंत्रण | शुभ विवाह</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Yatra+One&family=Tiro+Devanagari+Hindi:ital@0;1&family=Noto+Serif+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"></div>
+  <div id="petals" aria-hidden="true"></div>
+
+  <main>
+    <section class="gate" id="gate" aria-label="शाही निमंत्रण खोलें">
+      <div class="gate-ornament">❧ ✦ ❧</div>
+      <p class="eyebrow">राजसी परिवार की ओर से सादर आमंत्रण</p>
+      <div class="gate-crown">♛</div>
+      <h1>शुभ विवाह</h1>
+      <p class="gate-sub">एक मंगलमय अवसर का स्नेहिल निमंत्रण</p>
+      <button class="scroll-closed" id="openInvite" aria-label="निमंत्रण खोलें">
+        <span class="scroll-rod rod-top"></span>
+        <span class="scroll-fabric">
+          <span class="seal">ॐ</span>
+          <span class="scroll-label">शाही निमंत्रण</span>
+          <span class="scroll-hint">स्पर्श करके खोलें</span>
+        </span>
+        <span class="scroll-rod rod-bottom"></span>
+      </button>
+      <p class="gate-foot">॥ श्री गणेशाय नमः ॥</p>
+      <div class="gate-ornament bottom">❧ ✦ ❧</div>
+    </section>
+
+    <section class="invitation hidden" id="invitation">
+      <header class="topbar">
+        <span>॥ श्री गणेशाय नमः ॥</span>
+        <span class="topbar-flourish">✦ ❧ ✦</span>
+      </header>
+
+      <section class="hero parchment">
+        <div class="corner c1">❧</div><div class="corner c2">❧</div>
+        <p class="mantra">वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ।<br>निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा॥</p>
+        <div class="ganesh">ॐ</div>
+        <p class="small-cap">मंगल परिणय • २०२६</p>
+        <h2>आयु० <span data-bride>सिद्धि माही</span></h2>
+        <div class="and">एवं</div>
+        <h2>चि० <span data-groom>आकाश माही</span></h2>
+        <p class="intro-copy">दो दिलों का पावन मिलन, दो परिवारों का सम्मान और स्नेह।<br>इस शुभ अवसर पर आपकी गरिमामयी उपस्थिति सादर प्रार्थनीय है।</p>
+        <div class="gold-divider"><span>✦</span></div>
+        <p class="invitation-line">श्री गणेश एवं कुलदेवताओं के आशीर्वाद से<br>हम आपको इस मंगलमय विवाहोत्सव में सपरिवार आमंत्रित करते हैं।</p>
+        <div class="hero-photo-frame">
+          <img src="assets/images/pic1.jpg" alt="वर-वधू का चित्र" onerror="this.parentElement.classList.add('no-photo');this.remove()">
+          <span class="photo-placeholder">यहाँ pic1.jpg रखें<br><small>वर-वधू का मुख्य चित्र</small></span>
+        </div>
+        <div class="hero-bottom">❧ प्रेम • विश्वास • मंगलमय जीवन ❧</div>
+      </section>
+
+      <section class="count-section">
+        <p class="section-kicker">मंगल घड़ी का आगमन</p>
+        <h2>शुभ विवाह की उलटी गिनती</h2>
+        <p class="date-line">०९ दिसम्बर २०२६ • बुधवार</p>
+        <div class="countdown" id="countdown">
+          <div><strong id="days">--</strong><span>दिन</span></div>
+          <div><strong id="hours">--</strong><span>घंटे</span></div>
+          <div><strong id="minutes">--</strong><span>मिनट</span></div>
+          <div><strong id="seconds">--</strong><span>सेकंड</span></div>
+        </div>
+        <p class="count-note" id="countNote">आपकी शुभकामनाओं की प्रतीक्षा रहेगी।</p>
+      </section>
+
+      <section class="events parchment">
+        <p class="section-kicker">मंगलमय कार्यक्रम</p>
+        <h2>वैवाहिक कार्यक्रम</h2>
+        <div class="event-list">
+          <article class="event"><span class="event-symbol">❧</span><div><h3>गोविन्द महाराज का नेवतन</h3><p>०४ दिसम्बर २०२६ • शुक्रवार</p></div></article>
+          <article class="event"><span class="event-symbol">✺</span><div><h3>गोविन्द महाराज का भुजन</h3><p>०५ दिसम्बर २०२६ • शनिवार</p></div></article>
+          <article class="event"><span class="event-symbol">❀</span><div><h3>पूजा एवं मटकोर</h3><p>०५ दिसम्बर २०२६ • शनिवार</p></div></article>
+          <article class="event"><span class="event-symbol">❁</span><div><h3>हल्दी एवं मेहंदी</h3><p>०८ दिसम्बर २०२६ • मंगलवार</p></div></article>
+          <article class="event wedding-event"><span class="event-symbol">♛</span><div><h3>शुभ विवाह</h3><p>०९ दिसम्बर २०२६ • बुधवार</p></div></article>
+        </div>
+      </section>
+
+      <section class="couple-section">
+        <p class="section-kicker">दो परिवार • एक नया अध्याय</p>
+        <h2>शुभ परिणय</h2>
+        <div class="couple-grid">
+          <figure class="portrait">
+            <div class="portrait-frame"><img src="assets/images/pic2.jpg" alt="वधू का चित्र" onerror="this.parentElement.classList.add('no-photo');this.remove()"><span class="photo-placeholder">pic2.jpg<br><small>वधू का चित्र</small></span></div>
+            <figcaption><span>आयु०</span><strong data-bride>सिद्धि माही</strong></figcaption>
+          </figure>
+          <div class="ampersand">❦</div>
+          <figure class="portrait">
+            <div class="portrait-frame"><img src="assets/images/pic3.jpg" alt="वर का चित्र" onerror="this.parentElement.classList.add('no-photo');this.remove()"><span class="photo-placeholder">pic3.jpg<br><small>वर का चित्र</small></span></div>
+            <figcaption><span>चि०</span><strong data-groom>आकाश माही</strong></figcaption>
+          </figure>
+        </div>
+        <div class="gallery">
+          <img src="assets/images/pic4.jpg" alt="परिवार का चित्र" onerror="this.style.display='none'">
+          <img src="assets/images/pic5.jpg" alt="युगल का चित्र" onerror="this.style.display='none'">
+          <img src="assets/images/pic6.jpg" alt="स्मृति चित्र" onerror="this.style.display='none'">
+        </div>
+      </section>
+
+      <section class="venue parchment">
+        <p class="section-kicker">आपकी प्रतीक्षा में</p>
+        <h2>विवाह स्थल</h2>
+        <div class="venue-icon">⌖</div>
+        <h3>‘पार्टी जोन’</h3>
+        <p>गौशाला चौक, सीतामढ़ी</p>
+        <a class="map-link" id="mapLink" href="https://www.google.com/maps/search/?api=1&query=Party+Zone+Gaushala+Chowk+Sitamarhi" target="_blank" rel="noopener">मार्ग देखें <span>↗</span></a>
+      </section>
+
+      <section class="family-note">
+        <div class="family-ornament">✦ ❧ ✦</div>
+        <h2>सादर निमंत्रण</h2>
+        <p>आपकी मंगलमयी उपस्थिति एवं शुभाशीष हमारे लिए अमूल्य होंगे।<br>कृपया सपरिवार पधारकर नवयुगल को अपना स्नेह और आशीर्वाद प्रदान करें।</p>
+        <p class="blessing">॥ शुभमस्तु ॥</p>
+        <button class="share-button" id="shareButton">निमंत्रण साझा करें</button>
+        <button class="back-button" id="backTop">शीर्ष पर लौटें ↑</button>
+        <p class="footer-mantra">॥ श्री गणेशाय नमः ॥</p>
+      </section>
+    </section>
+  </main>
+
+  <script src="js/wedding-data.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
