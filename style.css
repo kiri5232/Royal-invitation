@@ -1,0 +1,525 @@
+
+/* =================================
+   THE ROYAL INVITATION
+   Main Stylesheet
+================================= */
+
+:root {
+    --gold: #d4af62;
+    --dark-gold: #a77b32;
+    --cream: #fff4df;
+    --wine: #5b1425;
+    --deep-wine: #280b17;
+    --white: #fffaf0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Playfair Display', serif;
+    background: var(--deep-wine);
+    color: var(--cream);
+    overflow-x: hidden;
+}
+
+/* BACKGROUND */
+
+.background-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: -2;
+
+    background:
+        linear-gradient(
+            rgba(30, 5, 15, 0.85),
+            rgba(30, 5, 15, 0.92)
+        ),
+        radial-gradient(
+            circle at center,
+            #853d35,
+            #280b17 75%
+        );
+}
+
+/* PETALS */
+
+#petals-container {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 5;
+}
+
+/* MAIN WRAPPER */
+
+.invitation-wrapper {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 15px;
+}
+
+/* WELCOME SCREEN */
+
+.welcome-screen {
+    width: 100%;
+    max-width: 650px;
+    min-height: 550px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    padding: 40px 20px;
+
+    border: 1px solid rgba(212, 175, 98, 0.6);
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(91, 20, 37, 0.95),
+            rgba(40, 11, 23, 0.98)
+        );
+
+    box-shadow:
+        0 0 50px rgba(0, 0, 0, 0.4),
+        inset 0 0 30px rgba(212, 175, 98, 0.08);
+
+    animation: fadeIn 1.5s ease;
+}
+
+/* ROYAL SEAL */
+
+.royal-seal {
+    width: 90px;
+    height: 90px;
+
+    border: 2px solid var(--gold);
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 30px;
+
+    box-shadow:
+        0 0 20px rgba(212, 175, 98, 0.3),
+        inset 0 0 15px rgba(212, 175, 98, 0.2);
+}
+
+.royal-seal span {
+    font-family: 'Cinzel', serif;
+    font-size: 45px;
+    color: var(--gold);
+}
+
+/* WELCOME TEXT */
+
+.welcome-label {
+    color: var(--gold);
+    letter-spacing: 4px;
+    font-size: 11px;
+    margin-bottom: 20px;
+}
+
+.welcome-screen h1 {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(25px, 5vw, 43px);
+    color: var(--gold);
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.welcome-subtitle {
+    font-size: 15px;
+    color: #e8d2a5;
+    letter-spacing: 1px;
+    margin-bottom: 45px;
+}
+
+/* OPEN BUTTON */
+
+.open-btn {
+    padding: 16px 30px;
+
+    background: linear-gradient(
+        135deg,
+        #e4c47d,
+        #b68a42
+    );
+
+    color: var(--deep-wine);
+    border: none;
+
+    font-family: 'Cinzel', serif;
+    font-size: 13px;
+    font-weight: bold;
+
+    letter-spacing: 1px;
+    cursor: pointer;
+
+    transition: 0.4s ease;
+}
+
+.open-btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(212, 175, 98, 0.3);
+}
+
+.open-btn span {
+    margin: 0 8px;
+}
+
+.scroll-hint {
+    margin-top: 35px;
+    font-size: 12px;
+    color: #c5a878;
+    font-style: italic;
+}
+
+/* INVITATION CARD */
+
+.invitation-card {
+    width: 100%;
+    max-width: 750px;
+
+    background: var(--cream);
+    color: var(--wine);
+
+    padding: 12px;
+
+    box-shadow: 0 15px 60px rgba(0, 0, 0, 0.5);
+
+    animation: revealCard 1.2s ease;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.card-border {
+    border: 2px solid var(--dark-gold);
+    outline: 1px solid var(--dark-gold);
+    outline-offset: -7px;
+
+    padding: 55px 35px;
+    text-align: center;
+}
+
+.top-decoration {
+    font-size: 45px;
+    color: var(--dark-gold);
+    margin-bottom: 20px;
+}
+
+.small-heading {
+    font-family: 'Tiro Devanagari Hindi', serif;
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+.invitation-heading {
+    font-family: 'Tiro Devanagari Hindi', serif;
+    font-size: 35px;
+    color: var(--dark-gold);
+    margin-bottom: 12px;
+}
+
+.card-border h2 {
+    font-family: 'Tiro Devanagari Hindi', serif;
+}
+
+.invitation-text {
+    max-width: 480px;
+    margin: 25px auto;
+    font-family: 'Tiro Devanagari Hindi', serif;
+    font-size: 17px;
+    line-height: 2;
+}
+
+/* COUPLE */
+
+.couple-section {
+    margin: 45px 0;
+}
+
+.couple-section h3 {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(25px, 5vw, 38px);
+    color: var(--wine);
+}
+
+.ampersand {
+    display: block;
+    color: var(--dark-gold);
+    font-size: 35px;
+    margin: 12px;
+    font-style: italic;
+}
+
+.ornament {
+    color: var(--dark-gold);
+    font-size: 28px;
+    margin: 25px 0;
+}
+
+/* DATE */
+
+.date-section {
+    margin: 35px 0;
+}
+
+.section-label {
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: var(--dark-gold);
+    margin-bottom: 15px;
+}
+
+.date-section h2 {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(22px, 4vw, 30px);
+    margin-bottom: 10px;
+}
+
+/* COUNTDOWN */
+
+.countdown-section {
+    margin: 45px 0;
+}
+
+.countdown-section h3 {
+    font-family: 'Cinzel', serif;
+    font-size: 19px;
+    margin-bottom: 25px;
+    color: var(--dark-gold);
+}
+
+.countdown {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.time-box {
+    width: 85px;
+    padding: 15px 8px;
+
+    background: var(--wine);
+    color: var(--cream);
+
+    border: 1px solid var(--dark-gold);
+}
+
+.time-box span {
+    display: block;
+    font-size: 27px;
+    font-weight: bold;
+}
+
+.time-box small {
+    display: block;
+    margin-top: 7px;
+    color: var(--gold);
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+/* CEREMONY */
+
+.ceremony-section {
+    margin: 45px 0;
+}
+
+.ceremony-section h2,
+.gallery-section h2,
+.venue-section h2 {
+    font-size: 25px;
+    color: var(--dark-gold);
+    margin-bottom: 25px;
+}
+
+.ceremony-item {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.ceremony-icon {
+    color: var(--dark-gold);
+    font-size: 30px;
+}
+
+.ceremony-item h3 {
+    font-family: 'Tiro Devanagari Hindi', serif;
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+/* GALLERY */
+
+.gallery-section {
+    margin: 50px 0;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+
+    border: 3px solid var(--dark-gold);
+
+    transition: 0.4s ease;
+}
+
+.gallery img:hover {
+    transform: scale(1.03);
+}
+
+/* VENUE */
+
+.venue-section {
+    margin: 50px 0;
+    line-height: 2;
+}
+
+.venue-section h3 {
+    font-size: 23px;
+    margin-bottom: 8px;
+}
+
+.map-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+
+    background: var(--wine);
+    color: var(--gold);
+
+    text-decoration: none;
+    border: 1px solid var(--dark-gold);
+
+    transition: 0.3s ease;
+}
+
+.map-btn:hover {
+    background: var(--dark-gold);
+    color: white;
+}
+
+/* FOOTER */
+
+footer {
+    margin-top: 50px;
+    line-height: 2;
+}
+
+footer h2 {
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+footer p {
+    font-family: 'Tiro Devanagari Hindi', serif;
+}
+
+footer h3 {
+    margin-top: 25px;
+    color: var(--dark-gold);
+}
+
+.footer-brand {
+    margin-top: 25px;
+    font-family: 'Cinzel', serif;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+/* ANIMATIONS */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes revealCard {
+    from {
+        opacity: 0;
+        transform: scale(0.92);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .welcome-screen {
+        min-height: 480px;
+        padding: 30px 15px;
+    }
+
+    .welcome-label {
+        letter-spacing: 2px;
+    }
+
+    .card-border {
+        padding: 45px 18px;
+    }
+
+    .invitation-text {
+        font-size: 15px;
+    }
+
+    .gallery img {
+        height: 150px;
+    }
+
+    .countdown {
+        gap: 8px;
+    }
+
+    .time-box {
+        width: 70px;
+        padding: 12px 5px;
+    }
+
+    .time-box span {
+        font-size: 22px;
+    }
+
+}
