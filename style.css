@@ -1,0 +1,77 @@
+*{box-sizing:border-box}
+:root{--wine:#3b0714;--wine2:#650d22;--gold:#d8b45d;--gold2:#f4df9d;--ink:#5b1c24;--paper:#f6e6b2}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at top,#74152c 0,#390713 55%,#19050b 100%);color:var(--gold2);font-family:"Noto Serif Devanagari",serif;overflow-x:hidden}
+.ambient{position:fixed;inset:0;pointer-events:none;opacity:.15;background-image:radial-gradient(#f4df9d 1px,transparent 1px);background-size:46px 46px;z-index:0}
+#petals{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:8}
+.petal{position:absolute;top:-40px;color:#e8b7a9;text-shadow:0 0 10px #f5c3b0;animation:fall linear forwards;opacity:.8}
+@keyframes fall{to{transform:translate3d(var(--drift),110vh,0) rotate(620deg);opacity:.08}}
+main{position:relative;z-index:1}
+.gate{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:35px 18px;position:relative;isolation:isolate}
+.gate:before{content:"";position:absolute;inset:18px;border:1px solid #c69b49;outline:1px solid #c69b4944;outline-offset:7px;pointer-events:none}
+.gate-ornament{color:var(--gold);font-size:27px;letter-spacing:10px;margin-bottom:12px}
+.gate-ornament.bottom{margin:24px 0 0}
+.eyebrow,.small-cap,.section-kicker{letter-spacing:2px;color:var(--gold);font-size:.8rem}
+.gate-crown{font-size:42px;color:var(--gold);margin:8px}
+.gate h1{font-family:"Yatra One",serif;font-size:clamp(2.5rem,9vw,4.8rem);font-weight:400;margin:0;color:var(--gold2);text-shadow:0 3px 20px #e2b75555}
+.gate-sub{color:#e7c98b;margin:8px 0 28px}
+.scroll-closed{border:0;background:none;color:inherit;cursor:pointer;width:min(310px,78vw);padding:0;filter:drop-shadow(0 18px 20px #120208aa);transition:transform .35s}
+.scroll-closed:hover{transform:translateY(-5px) scale(1.025)}
+.scroll-rod{display:block;height:19px;border-radius:20px;background:linear-gradient(#f8e3a1,#9d7028 28%,#f7dc8b 54%,#77501b);border:2px solid #f5d88b;position:relative;z-index:2}
+.scroll-fabric{display:flex;min-height:175px;align-items:center;justify-content:center;flex-direction:column;gap:10px;background:repeating-linear-gradient(95deg,#8b122a 0,#650d22 5px,#781128 10px,#500918 16px);border:1px solid #d6ae56;border-top:0;border-bottom:0;box-shadow:inset 0 0 25px #21030b, inset 0 0 0 7px #c69a4b22}
+.seal{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle,#b98737,#6e3a16);border:2px solid #f1d58b;box-shadow:0 0 0 4px #d8b45d44;color:#fff0bd;font-size:24px}
+.scroll-label{font-family:"Yatra One";font-size:1.8rem;color:#f6dc9a;text-shadow:0 2px 4px #26030a}
+.scroll-hint{font-size:.8rem;color:#f0d9a1}
+.gate-foot{font-size:.9rem;color:var(--gold);margin-top:20px}
+.invitation{max-width:900px;margin:0 auto;padding:16px 18px 55px;opacity:1}
+.hidden{display:none}
+.topbar{display:flex;justify-content:space-between;align-items:center;padding:14px 4px;color:var(--gold);font-size:.8rem;letter-spacing:2px}
+.topbar-flourish{font-size:1.2rem}
+.parchment{color:var(--ink);background:linear-gradient(115deg,#e9c979,#f7e7b4 22%,#f1d995 50%,#f9e9b7 76%,#dfbd6b);position:relative;border:1px solid #c69a46;box-shadow:0 18px 45px #16030a88,inset 0 0 0 7px #8c5c2630,inset 0 0 0 10px #fff0b355}
+.hero{text-align:center;padding:42px 24px 30px;overflow:hidden}
+.hero:before,.events:before,.venue:before{content:"";position:absolute;inset:14px;border:1px solid #9c632d88;pointer-events:none}
+.corner{position:absolute;font-size:38px;color:#9b5d2a}.c1{top:12px;left:18px}.c2{top:12px;right:18px;transform:scaleX(-1)}
+.mantra{font-size:clamp(.8rem,2.5vw,1rem);line-height:1.9;margin:0 auto 8px;color:#753b24}
+.ganesh{font-family:serif;font-size:45px;color:#9a5b2c;margin:5px}
+.small-cap{color:#8c4a27;margin:14px 0 8px}
+.hero h2{font-family:"Yatra One",serif;font-size:clamp(2rem,7vw,3.4rem);font-weight:400;color:#7b2825;margin:5px 0;text-shadow:0 1px #f9e8b7}
+.and{font-family:"Yatra One";font-size:1.5rem;color:#a06a31;margin:0}
+.intro-copy,.invitation-line{line-height:2;font-size:clamp(.88rem,2.7vw,1.05rem);margin:20px auto;max-width:650px}
+.gold-divider{display:flex;align-items:center;gap:12px;max-width:300px;margin:18px auto;color:#9a612d}.gold-divider:before,.gold-divider:after{content:"";height:1px;background:#a66c36;flex:1}
+.hero-photo-frame{width:min(300px,80%);height:300px;margin:25px auto 10px;border:8px double #a46b2d;outline:1px solid #f9e5a5;outline-offset:4px;background:linear-gradient(145deg,#7a1a2c,#3e0714);position:relative;display:grid;place-items:center;overflow:hidden}
+.hero-photo-frame img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.photo-placeholder{display:none;color:#f3d58a;text-align:center;line-height:1.8;font-size:.95rem}
+.no-photo .photo-placeholder{display:block}.photo-placeholder small{font-size:.75rem;opacity:.8}
+.hero-bottom{margin-top:24px;color:#8c4a27;letter-spacing:2px}
+.count-section{text-align:center;padding:55px 12px 60px}
+.count-section h2,.couple-section h2,.events h2,.venue h2,.family-note h2{font-family:"Yatra One";font-size:clamp(1.8rem,6vw,2.7rem);font-weight:400;color:var(--gold2);margin:5px 0 10px}
+.date-line{color:#f0d69b;margin:10px}
+.countdown{display:flex;justify-content:center;gap:clamp(8px,3vw,22px);margin:24px auto 15px}
+.countdown div{width:clamp(65px,17vw,105px);padding:13px 4px;border:1px solid #cba24e;background:linear-gradient(145deg,#651127aa,#2a0611cc);box-shadow:inset 0 0 15px #d4a34a1c}
+.countdown strong{display:block;font-family:Georgia,serif;font-size:clamp(1.7rem,6vw,2.5rem);color:#f8df9c;font-weight:400}
+.countdown span{font-size:.78rem;color:#d9b66e}
+.count-note{font-size:.85rem;color:#d9b66e}
+.events{text-align:center;padding:42px 28px;margin:0 0 55px}
+.events h2{color:#79301f}
+.event-list{max-width:590px;margin:25px auto 0;text-align:right}
+.event{display:flex;align-items:center;gap:18px;padding:16px 12px;border-bottom:1px solid #a56c383d}
+.event-symbol{font-size:1.8rem;color:#a16a31;width:38px;text-align:center}
+.event h3{margin:0 0 4px;font-size:1.05rem;color:#74291f}.event p{margin:0;color:#8e5730;font-size:.9rem}
+.wedding-event{background:#a76c3020;border:1px solid #a66c3666;margin-top:10px}
+.couple-section{text-align:center;padding:10px 4px 55px}
+.couple-grid{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px;max-width:650px;margin:28px auto}
+.portrait{margin:0}.portrait-frame{width:min(100%,245px);height:300px;margin:auto;border:7px double var(--gold);outline:1px solid #f4d995;outline-offset:4px;background:linear-gradient(145deg,#701329,#25050d);position:relative;display:grid;place-items:center;overflow:hidden}
+.portrait-frame img{position:absolute;width:100%;height:100%;object-fit:cover}
+.portrait figcaption{display:flex;flex-direction:column;gap:3px;margin-top:15px;color:#e8c77c}.portrait figcaption strong{font-family:"Yatra One";font-size:1.25rem;font-weight:400}
+.ampersand{font-size:2rem;color:var(--gold)}
+.gallery{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:28px auto 0}
+.gallery img{width:clamp(85px,25vw,155px);height:130px;object-fit:cover;border:4px double var(--gold);padding:3px;background:#650d22}
+.venue{text-align:center;padding:42px 20px;margin:0 0 55px}
+.venue h2{color:#7b2c22}.venue-icon{font-size:2.4rem;color:#9c612e}.venue h3{font-family:"Yatra One";font-size:1.7rem;font-weight:400;margin:8px;color:#74291f}.venue p{margin:5px;color:#8e5730}
+.map-link{display:inline-block;margin-top:20px;padding:10px 24px;border:1px solid #9d652e;color:#78301f;text-decoration:none;transition:.2s}.map-link:hover{background:#9d652e;color:#fff2c7}
+.family-note{text-align:center;padding:15px 10px 35px;line-height:2}.family-ornament{color:var(--gold);font-size:1.5rem;letter-spacing:9px}
+.family-note p{color:#e8cb8c;font-size:.95rem;line-height:2}.blessing{font-family:"Yatra One";font-size:1.5rem!important;color:var(--gold2)!important}
+.share-button,.back-button{display:inline-block;margin:8px 5px;padding:11px 22px;border:1px solid var(--gold);background:#6b1024;color:#f7dfa0;font:inherit;cursor:pointer}.back-button{background:transparent}
+.footer-mantra{font-size:.8rem!important;color:#c79e52!important;margin-top:30px}
+@media(max-width:540px){.invitation{padding:10px 10px 35px}.hero{padding:38px 17px 25px}.hero-photo-frame{height:250px}.events{padding:35px 18px}.event{gap:10px;padding:14px 4px}.event h3{font-size:.96rem}.event p{font-size:.82rem}.portrait-frame{height:220px}.couple-grid{gap:5px}.ampersand{font-size:1.4rem}.topbar{font-size:.7rem}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
